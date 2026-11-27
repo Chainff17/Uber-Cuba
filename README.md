@@ -31,6 +31,6 @@ Esto es una base para un piloto, **no un servicio listo para operar en producci�
 
 ## Publicación en GitHub Pages
 
-El flujo `.github/workflows/pages.yml` compila y publica en GitHub Pages con la ruta base `/Uber-Cuba/`. En los ajustes del repositorio, selecciona **Settings → Pages → Build and deployment → Source: GitHub Actions**. El flujo se ejecuta al enviar cambios a `main` o a la rama de trabajo y también se puede iniciar desde Actions.
+El flujo `.github/workflows/pages.yml` compila y publica en GitHub Pages con la ruta base `/Uber-Cuba/`. En los ajustes del repositorio, selecciona **Settings → Pages → Build and deployment → Source: GitHub Actions**. El flujo se ejecuta al enviar cambios a `main` o a la rama de trabajo. Una vez que el flujo exista en la rama predeterminada, también podrá iniciarse manualmente desde Actions. Si el entorno `github-pages` restringe las ramas, autoriza la rama de trabajo o integra los cambios en `main` antes de publicar.
 
 Para activar las cuentas y solicitudes en la versión publicada, añade las variables de repositorio `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` en **Settings → Secrets and variables → Actions → Variables** y vuelve a ejecutar el flujo. Usa únicamente la clave publicable/anon; ambas variables son visibles en el código descargado por los navegadores. Configura además en Supabase Auth la URL publicada y sus redirecciones permitidas. Sin esas variables, la página abre mostrando que falta la conexión; no finge enviar viajes.
